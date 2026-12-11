@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/dacite/dacite-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/dacite/dacite-${{ version }}.tar.gz
   sha256: 0941c63c6c87eb148cea1560ef65db883a1515bd1440275ad1b9330806ba4be8
 
 build:
